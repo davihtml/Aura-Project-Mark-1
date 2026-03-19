@@ -1,0 +1,76 @@
+.inputpost{
+    padding: 10px;
+    border: none;
+    border-radius: 50px;
+}
+
+
+.postar{
+    gap: 10px;
+    position: fixed;
+    top: 80%;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.postar button{
+    border: none;
+    font-family: 'poppins';
+    padding: 10px;
+    border-radius: 50px;
+}
+
+.post{
+    margin: 10px;
+    border-radius: 20px;
+    border: 1px solid rgb(255, 255, 255);
+    padding: 10px;
+    background-color: rgb(51, 51, 51);   
+}
+
+.post img{
+    width: 30px;
+    display: flex;
+    border-radius: 100px;
+}
+
+.user{
+    background-color: rgba(0, 0, 0, 0.544);
+    font-family: 'poppins';
+    color: aliceblue;
+    display: flex;
+    align-items: start;
+    gap: 10px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.user h3{
+        font-size: 15px;
+    font-family: 'space grotesk';
+}
+
+.user p{
+    font-size: 14px;
+    color: rgb(148, 148, 148);
+}
+
+.contentpost{
+    font-family: 'poppins';
+    margin: 10px 10px 10px 10px;
+    color: aliceblue;
+}
+
+.horaedatapost{
+    font-size: 12px;
+    margin: 10px;
+    font-family: 'poppins';
+    color: rgb(130, 130, 130);
+}
+
+.inputpost:focus{
+    outline: none;
+}
