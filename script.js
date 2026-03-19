@@ -1,4 +1,3 @@
-
 // inicia na home
 window.addEventListener('DOMContentLoaded', () => {
     carregarPagina('home')
